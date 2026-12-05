@@ -1,32 +1,197 @@
-<h1 align="center">Hi 👋, I'm KUSH BHATT</h1>
-<h3 align="center">B.Tech AI Student @ Ganpat University | Learning ML, Python, AI & Web Development</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bhattkush&label=Profile%20views&color=0e75b6&style=flat" alt="bhattkush" /> </p>
+<!--
+  GitHub Profile README
+  Repository: Bhattkush/bhattkush
+-->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhattkush" alt="bhattkush" /></a> </p>
+<div align="center">
 
-- 👀 **I’m passionate about Python Devlopment,Mongodb, AI/ML,and Fullstack Devlopment.**
+# Hi, I'm Kush Bhatt 👋
 
-- 🌱 **I’m currently learning how to build intelligent systems using AI**
+### Software Developer | AI & ML Enthusiast | Building Real-World Products
 
-- 🤝 **I love working in teams, sharing ideas, and growing together through collaboration and feedback**
-
-- 📝 I Often time write articles on [@bhattkush30](@bhattkush30)
-
-- 📫 How to reach me **kushbhatt295@gmail.com | https://www.linkedin.com/in/kush-bhatt-63765b2a6/**
-
-- ⚡ Fun fact **I learn faster by building real projects than reading tutorials.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kush-bhatt-63765b2a6/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kush-bhatt-63765b2a6/" height="30" width="40" /></a>
-<a href="https://medium.com/@bhattkush30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@bhattkush30" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/kushbhatt/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/kushbhatt/" height="30" width="40" /></a>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Python+%7C+FastAPI+%7C+React+Native;Artificial+Intelligence+%26+Machine+Learning;Building+Products+with+JANELIX+TECH" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://github.com/Bhattkush">
+    <img src="https://img.shields.io/badge/GitHub-Bhattkush-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:janelixtech1212@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bhattkush&show_icons=true&locale=en&layout=compact" alt="bhattkush" /></p>
+<img src="https://komarev.com/ghpvc/?username=Bhattkush&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bhattkush&show_icons=true&locale=en" alt="bhattkush" /></p>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Kush Bhatt**, a Computer Engineering student specializing in Artificial Intelligence at Ganpat University, passionate about software development, AI, and building practical technology solutions.
+
+- 🎓 Currently pursuing B.Tech in Computer Engineering (AI Specialization).
+- 💻 Interested in Full-Stack Development and AI/ML.
+- 🚀 Building real-world software products and applications.
+- 🧠 Learning Data Structures & Algorithms using C++.
+- 🌱 Exploring Python, FastAPI, React Native and modern backend technologies.
+- 🏢 Working towards building innovative products through **JANELIX TECH**.
+- 🎯 Goal: Become a skilled software engineer and product developer.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,c,js" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,reactnative,nextjs" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,dotnet,php,nodejs" />
+</p>
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,supabase,git,github,postman,vscode,visualstudio" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🖨️ PrintSetu – Smart Xerox & Printing Platform
+
+A smart printing platform that connects customers with nearby Xerox shops.
+
+- QR-based document upload and printing workflow.
+- Online payment integration.
+- Shop owner management system.
+- Automated document deletion for privacy.
+- Desktop printing application.
+
+**Tech:** Python, Web Technologies, AWS, Razorpay
+
+### 🚗 GoCity – Smart Ride Booking Platform
+
+A ride-booking startup concept designed for local transportation.
+
+- Customer ride booking.
+- Driver registration and Drive & Earn.
+- Fare calculation and ride management.
+- Real-time ride booking architecture.
+
+**Tech:** React Native, Python, FastAPI, PostgreSQL
+
+### 🏥 HealthQ – Doctor Appointment System
+
+A doctor appointment and clinic management application.
+
+- Doctor appointment booking.
+- Patient registration and authentication.
+- Clinic management.
+- Appointment scheduling.
+
+**Tech:** React Native, FastAPI, PostgreSQL
+
+### 🌱 ByteFarm – Smart Agriculture Project
+
+A technology-based project exploring digital solutions for agriculture.
+
+**Tech:** Python, Database Technologies, Web Development
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhattkush&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhattkush&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=Bhattkush&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Bhattkush/Bhattkush/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🎓 Education
+
+**Ganpat University**
+
+B.Tech – Computer Engineering (Artificial Intelligence Specialization)
+
+**Government Polytechnic, Himmatnagar**
+
+Diploma – Information Technology Engineering
+
+---
+
+## 💼 Experience & Learning
+
+- **4ITSolution:** Web Development Internship (15 Days).
+- **Nmediasoft:** .NET MVC and SQL Internship (45 Days).
+- **Deloitte Australia:** Data Analytics Virtual Experience.
+- **NPTEL:** Cloud Computing.
+- **IIT Bombay:** Python Course.
+
+---
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on projects, exploring internship opportunities and building innovative products.
+
+<p align="center">
+  <a href="https://github.com/Bhattkush">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:janelixtech1212@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://janelixtech-lovat.vercel.app/">
+    <img src="https://img.shields.io/badge/JANELIX%20TECH-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+<div align="center">
+
+### 💡 "Building ideas into products, one commit at a time."
+
+⭐ Thanks for visiting my profile!
+
+</div>
