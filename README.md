@@ -21,9 +21,9 @@
   <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:kushbhatt295@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="https://mail.google.com/mail/?view=cm&to=kushbhatt295%40gmail.com&su=Hello%20Kush&body=Hey%20Kush%21">
+  <img src="https://img.shields.io/badge/Gmail-Say%20Hey-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Bhattkush&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views" />
