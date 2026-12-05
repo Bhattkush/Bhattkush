@@ -183,9 +183,7 @@ I'm always interested in connecting with developers, collaborating on projects, 
   <a href="mailto:janelixtech1212@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
   </a>
-  <a href="https://janelixtech-lovat.vercel.app/">
-    <img src="https://img.shields.io/badge/JANELIX%20TECH-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+  
 </p>
 
 <div align="center">
