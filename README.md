@@ -10,9 +10,11 @@
 
 ### Software Developer | AI & ML Enthusiast | Building Real-World Products
 
+
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Python+%7C+FastAPI+%7C+React+Native;Artificial+Intelligence+%26+Machine+Learning;Building+Products+with+JANELIX+TECH" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Python+%7C+FastAPI+%7C+React+Native;Artificial+Intelligence+%26+Machine+Learning;Building+Real-World+Software+Products" alt="Typing SVG" />
 </p>
+
 
 <p>
   <a href="https://github.com/Bhattkush">
