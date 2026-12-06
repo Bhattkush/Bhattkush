@@ -86,44 +86,57 @@ I'm **Kush Bhatt**, a Computer Engineering student specializing in Artificial In
 
 ### 🖨️ PrintSetu – Smart Xerox & Printing Platform
 
-A smart printing platform that connects customers with nearby Xerox shops.
+A smart printing platform connecting customers with nearby Xerox shops through a digital printing workflow.
 
-- QR-based document upload and printing workflow.
-- Online payment integration.
-- Shop owner management system.
-- Automated document deletion for privacy.
+- QR-based document upload and printing.
+- Online payment integration using Razorpay.
+- Shop owner dashboard and print management.
+- Automated document deletion for customer privacy.
 - Desktop printing application.
 
 **Tech:** Python, Web Technologies, AWS, Razorpay
 
-### 🚗 GoCity – Smart Ride Booking Platform
+---
 
-A ride-booking startup concept designed for local transportation.
+### 🏥 HealthQ – Doctor Appointment & Clinic Management
 
-- Customer ride booking.
-- Driver registration and Drive & Earn.
-- Fare calculation and ride management.
-- Real-time ride booking architecture.
+A digital healthcare platform designed to simplify doctor appointments and clinic management.
+
+- Patient registration and authentication.
+- Doctor appointment booking.
+- Appointment scheduling and management.
+- Clinic management features.
+- Backend API integration.
 
 **Tech:** React Native, Python, FastAPI, PostgreSQL
 
-### 🏥 HealthQ – Doctor Appointment System
+---
 
-A doctor appointment and clinic management application.
+### 👁️ Eye Cancer Detection – AI & Computer Vision
 
-- Doctor appointment booking.
-- Patient registration and authentication.
-- Clinic management.
-- Appointment scheduling.
+An AI-powered computer vision project focused on analyzing eye-related images and identifying potential abnormalities for expert review.
 
-**Tech:** React Native, FastAPI, PostgreSQL
+- Upload eye-related images for analysis.
+- Image preprocessing and computer vision.
+- Deep learning-based image analysis.
+- Prediction and confidence score visualization.
+- Analysis results designed to support expert review.
+
+**Tech:** Python, Deep Learning, OpenCV, Computer Vision
+
+*Note: This project is intended as an AI research and decision-support tool, not a substitute for professional medical diagnosis.*
+
+---
 
 ### 🌱 ByteFarm – Smart Agriculture Project
 
 A technology-based project exploring digital solutions for agriculture.
 
-**Tech:** Python, Database Technologies, Web Development
+- Agriculture-focused digital solution.
+- Database-driven information management.
+- Web-based application development.
 
+**Tech:** Python, Database Technologies, Web Development
 ---
 
 ## 📊 GitHub Statistics
